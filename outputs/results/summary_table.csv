@@ -1,0 +1,6 @@
+Document,Date,Script,CER (S2),CER (S3),ΔCER,WER (S2),WER (S3),Semantic
+inquisicion_1667,1640,mixed_print_cursive,0.174,0.160,+0.014,0.701,0.532,N/A
+pleito_marques_viana,c.1575,secretary_cursive,0.163,0.165,-0.002,0.638,0.552,N/A
+pt3279_1857,1857,nineteenth_century_cursive,0.132,0.132,-0.000,0.445,0.445,N/A
+ahpg_1744,1744,eighteenth_century_administrative,0.203,0.203,+0.000,0.824,0.818,N/A
+ahpg_1606,1606,secretary_hand_1600s,0.127,0.147,-0.020,0.483,0.499,N/A

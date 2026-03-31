@@ -1,0 +1,11 @@
+doc_key,source_date,script_type,stage,cer,wer,substitutions,deletions,insertions,ref_chars,hyp_chars,semantic_score,judge_notes,judge_errors
+inquisicion_1667,1640,mixed_print_cursive,stage2_raw,0.17374881964117092,0.7005988023952096,67,14,80,1125,1059,,,[]
+inquisicion_1667,1640,mixed_print_cursive,stage3_refined,0.1601123595505618,0.5319148936170213,71,19,76,1125,1068,,,[]
+pleito_marques_viana,c.1575,secretary_cursive,stage2_raw,0.16308671439936356,0.6384976525821596,97,30,39,1264,1255,,,[]
+pleito_marques_viana,c.1575,secretary_cursive,stage3_refined,0.16525096525096525,0.5520361990950227,91,56,27,1264,1293,,,[]
+pt3279_1857,1857,nineteenth_century_cursive,stage2_raw,0.1318506751389992,0.44502617801047123,70,17,47,1289,1259,,,[]
+pt3279_1857,1857,nineteenth_century_cursive,stage3_refined,0.13195548489666137,0.44502617801047123,69,17,48,1289,1258,,,[]
+ahpg_1744,1744,eighteenth_century_administrative,stage2_raw,0.20319432120674358,0.8242424242424242,89,30,78,1175,1127,,,[]
+ahpg_1744,1744,eighteenth_century_administrative,stage3_refined,0.20284697508896798,0.8181818181818182,85,30,81,1175,1124,,,[]
+ahpg_1606,1606,secretary_hand_1600s,stage2_raw,0.12712300566134843,0.48348348348348347,80,8,104,2039,1943,,,[]
+ahpg_1606,1606,secretary_hand_1600s,stage3_refined,0.14716223003515821,0.49859154929577465,114,36,84,2039,1991,,,[]

@@ -1,0 +1,8 @@
+.env
+/outputs/*
+!/outputs/results/
+/outputs/results/**
+!/outputs/results/evaluation_results.csv
+!/outputs/results/summary_table.csv
+!/outputs/results/pipeline_output.json
+!/outputs/results/error_analysis.csv
